@@ -1,0 +1,32 @@
+#--------------------------------------------------------------------
+# ENVIRONMENT
+#--------------------------------------------------------------------
+
+CI_ENVIRONMENT = development
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+
+app.baseURL = 'http://localhost:8080/'
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+
+database.default.hostname = localhost
+database.default.database = reservas_db
+database.default.username = root
+database.default.password = 
+database.default.DBDriver = MySQLi
+database.default.DBPrefix = 
+database.default.port = 3306
+
+#--------------------------------------------------------------------
+# JWT SECRET
+#--------------------------------------------------------------------
+
+jwt.secret = "your-super-secret-jwt-key-change-this-in-production-2024"
+jwt.issuer = "reservas-system"
+jwt.audience = "reservas-app"
+jwt.expire = 3600

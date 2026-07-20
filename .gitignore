@@ -1,0 +1,37 @@
+```
+# Dependencies
+vendor/
+
+# Environment
+.env
+
+# Logs and temp files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# PHP specific
+*.php~
+*.swp
+*.swo
+
+# Composer
+composer.lock
+
+# Test related
+.phpunit.result.cache
+
+```
